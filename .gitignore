@@ -6,3 +6,4 @@ models/
 ig_session.json
 __pycache__/
 *.pyc
+tools/
